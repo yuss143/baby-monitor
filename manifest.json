@@ -1,0 +1,15 @@
+{
+  "name": "婴儿睡眠监护",
+  "short_name": "婴儿监护",
+  "description": "基于 STM32 的婴儿智能睡眠监护系统手机控制面板",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef3f8",
+  "theme_color": "#2563eb",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
